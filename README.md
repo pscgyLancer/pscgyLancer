@@ -13,7 +13,7 @@
 ## 👨‍💻 关于我
 
 - 🌏 **所在地**：深圳
-- 🔗 **个人主页**：<a href="https://pscgylancer.cn/">pscgylancer.cn</a>
+- 🔗 **个人主页**：<a href="https://pscgylancer.cn/">个人主页</a>
 - 📅 **GitHub 成员**：2019 年至今
 - 🛠️ **技术方向**：.NET / C#、TypeScript、Rust、Go、Java、Docker
 - 🔥 **近期在做**：AI 编程工具、Agent 基础设施、自托管服务
