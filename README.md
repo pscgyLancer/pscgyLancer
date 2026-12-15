@@ -4,12 +4,7 @@
 
 ## 🌐 我的站点
 
-| 站点 | 地址 | 说明 |
-| --- | --- | --- |
-| 个人主页 | [pscgylancer.cn](https://pscgylancer.cn/) | 作品集与导航 |
-| 森柴导航 | [nav.pscgylancer.cn](https://nav.pscgylancer.cn/) | 网址导航 + 博客 |
-| 博客 | [nav.pscgylancer.cn/blog](https://nav.pscgylancer.cn/blog/) | AI 工具、开发笔记与服务器折腾记录 |
-| 碎碎念 | [pyq.pscgylancer.cn](https://pyq.pscgylancer.cn/) | 日常随记 |
+<a href="https://pscgylancer.cn/">个人主页</a>
 
 ## 🛠️ 技术栈
 
