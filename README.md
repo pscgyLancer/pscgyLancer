@@ -20,15 +20,6 @@
 
 ---
 
-## 📦 我的项目
-
-- **[PTRS](https://github.com/pscgyLancer/PTRS)** — 把 Claude Code / Codex 装进 Telegram、飞书、个人微信里指挥：流式思考与工具调用卡片、会话管理、权限模式、定时任务
-- **[Mask.ML](https://github.com/pscgyLancer/Mask.ML)** — ML.NET 机器学习识别人脸是否戴口罩
-- **[PipiEnglish](https://github.com/pscgyLancer/PipiEnglish)** — 幼儿英语启蒙互动 App：结构化每日课程、情境故事、单词点读与亲子任务
-- **[Sikiro.BuildEntity](https://github.com/pscgyLancer/Sikiro.BuildEntity)** — 生成实体的 VS 插件工具（Visual Studio SDK / VSIX）
-
----
-
 ## 🛠️ 技术栈
 
 ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
