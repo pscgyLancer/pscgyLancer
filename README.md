@@ -55,7 +55,6 @@
 ## 📫 联系我
 
 - Email：pscgyLancer@163.com
-- Bilibili：[pscgyLancer](https://space.bilibili.com/276267260)
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=pscgyLancer&color=2DF8C5&style=flat-square&label=Profile+Views" alt="Profile Views" />
