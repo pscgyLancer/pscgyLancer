@@ -13,6 +13,7 @@
 ## 📦 我的项目
 
 - [PTRS](https://github.com/pscgyLancer/PTRS) — 把 Claude Code / Codex 装进 Telegram、飞书、个人微信里指挥：流式思考与工具调用卡片、会话管理、权限模式、定时任务
+- [PipiEnglish](https://github.com/pscgyLancer/PipiEnglish) — 幼儿英语启蒙互动 App：结构化每日课程、情境故事、单词点读与亲子任务
 - [Mask.ML](https://github.com/pscgyLancer/Mask.ML) — ML.NET 机器学习识别人脸是否戴口罩
 
 ## 📫 联系我
