@@ -17,8 +17,8 @@
 
 ## 📦 我的项目
 
+- [PTRS](https://github.com/pscgyLancer/PTRS) — 把 Claude Code / Codex 装进 Telegram、飞书、个人微信里指挥：流式思考与工具调用卡片、会话管理、权限模式、定时任务
 - [Mask.ML](https://github.com/pscgyLancer/Mask.ML) — ML.NET 机器学习识别人脸是否戴口罩
-- [CQRS_Simple](https://github.com/pscgyLancer/CQRS_Simple) — CQRS 简单实现
 
 ## 📫 联系我
 
